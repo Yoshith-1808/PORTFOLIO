@@ -1,0 +1,434 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YOSHITH NAGIDI</title>
+  <meta name="description" content="Portfolio of Yoshith Nagidi, a Java Backend Engineer specializing in Spring Boot microservices, stateless JWT auth, and MySQL query optimization.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="assets/favicon_round.png">
+</head>
+<body>
+
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- FLOATING NAVBAR -->
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="#hero" title="Yoshith Nagidi">
+        <img src="assets/profile_front.jpg" alt="Yoshith Nagidi" class="nav-avatar">
+      </a>
+      <div class="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-sakuga-wrap">
+        <sakuga-toggle id="themeToggle" label="Light theme"></sakuga-toggle>
+      </div>
+    </nav>
+  </header>
+
+  <!-- STICKY SCROLL WRAPPER (HERO -> ABOUT ME CARD FLIP) -->
+  <div class="hero-sticky-outer">
+
+    <div class="sticky-avatar-track">
+      <div class="sticky-avatar-container">
+        <div class="avatar-card-wrapper" id="heroAvatarCard" title="Scroll or click to flip">
+          <div class="avatar-card-inner">
+            <div class="avatar-card-face avatar-card-front">
+              <img src="assets/profile_front.jpg" alt="Yoshith Nagidi Portrait">
+              <div class="avatar-floating-pill">
+                <span>Hi 👋</span>
+                <span class="flip-hint">Scroll / Click ↻</span>
+              </div>
+            </div>
+            <div class="avatar-card-face avatar-card-back">
+              <img src="assets/profile_back.jpg" alt="Yoshith Flatlay & Signature">
+              <div class="avatar-floating-pill">
+                <span>Yoshith ⚡</span>
+                <span class="flip-hint">Front view ↻</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <h1 class="title-display hero-name-line">YOSHITH</h1>
+            <h1 class="title-display hero-name-line">NAGIDI</h1>
+          </div>
+
+          <div class="hero-center-spacer" aria-hidden="true"></div>
+
+          <div class="hero-right">
+            <h2 class="title-display hero-role-line">JAVA BACKEND</h2>
+            <h2 class="title-display hero-role-line">ENGINEER</h2>
+            <p class="hero-tagline">
+              Specialized in architecting scalable Spring Boot microservices, stateless JWT authentication, and MySQL query optimization—improving API latency by up to 40%.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="nav-cta-btn" style="margin-left: 0; padding: 10px 20px;">
+                <span>View Projects</span>
+                <svg viewBox="0 0 24 24" fill="none"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="https://github.com/Yoshith-1808" target="_blank" rel="noopener noreferrer" class="skill-tag">GitHub ↗</a>
+              <a href="https://linkedin.com/in/yoshith-nagidi-0877b8252" target="_blank" rel="noopener noreferrer" class="skill-tag">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-content-left">
+          <div>
+            <span class="section-label">Background & Impact</span>
+            <h2 class="section-heading">ABOUT ME</h2>
+            <p class="about-intro-text">
+              Hi, I'm <span>Yoshith</span> — a performance-driven Java Backend Engineer based in Hyderabad, India. I specialize in architecting scalable <span>Spring Boot microservices</span>, high-throughput RESTful APIs, and secure distributed backends.
+            </p>
+          </div>
+
+          <div class="experience-block">
+            <h3 class="experience-block-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent-purple)" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+              Professional Experience
+            </h3>
+            <div class="timeline-item">
+              <div class="timeline-period">Jul 2025 – Jun 2026</div>
+              <div class="timeline-role">Java Backend Developer</div>
+              <div class="timeline-company">Revature (Client Project Deployment) • Hyderabad, India</div>
+              <ul class="timeline-desc">
+                <li>Delivered 5+ Spring Boot microservices supporting enterprise workflows around decoupled domain boundaries for independent deployment and horizontal scaling.</li>
+                <li>Engineered a stateless JWT + RBAC authorization layer enforcing strict endpoint security across protected routes with zero privilege incidents.</li>
+                <li>Optimized MySQL schemas and transactional queries via composite indexing and query rewriting, reducing average API latency by 40%.</li>
+                <li>Architected standardized RESTful API contracts with centralized exception handling and multi-layer Jakarta validation.</li>
+                <li>Conducted peer code reviews within bi-weekly Agile sprints, resolving database anti-patterns (such as N+1 query bottlenecks) and establishing CSR standards.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- FEATURED PROJECTS (KALEM NOTEBOOK 3D SCROLLING BOOK) -->
+  <section class="projects-section" id="projects">
+    <div class="projects-scroll-track">
+      <div class="projects-sticky-stage">
+        <div class="container">
+
+          <div class="projects-header-wrap">
+            <div>
+              <span class="section-label">Selected Works</span>
+              <h2 class="section-heading">FEATURED PROJECTS</h2>
+              <p class="section-desc">
+                Scroll down to flip through the engineering notebook—each page showcases a production backend system.
+              </p>
+            </div>
+            <div class="notebook-controls">
+              <span class="notebook-page-indicator" id="nbPageIndicator">01 / 04</span>
+            </div>
+          </div>
+
+          <div class="notebook-stage-wrap">
+            <div class="notebook-stage">
+              <div class="notebook-left-cover">
+                <div class="notebook-cover-stamp">Yoshith's Engineering Log</div>
+                <p class="notebook-cover-hint">Scroll down to turn pages automatically ↻</p>
+              </div>
+
+              <div class="notebook-pages-stack">
+                <div class="notebook-paper-edges" aria-hidden="true"></div>
+
+                <!-- Page 1 -->
+                <div class="notebook-page" data-page="0">
+                  <div class="notebook-face notebook-face-front">
+                    <div class="notebook-page-top">
+                      <span>Project 01 / 04</span>
+                      <span class="notebook-sticker-badge">Security & Auth</span>
+                    </div>
+                    <div class="notebook-photo-frame">
+                      <img src="assets/proj1.jpg" alt="Secure Authentication Platform" draggable="false">
+                    </div>
+                    <h3 class="notebook-title">Secure Authentication & Authorization Platform</h3>
+                    <p class="notebook-desc">Stateless JWT authentication engine with dynamic RBAC, eliminating session overhead across distributed microservices.</p>
+                    <div class="notebook-actions-row">
+                      <a href="#" class="notebook-open-btn open-modal-btn" data-project-id="1">View Details ↗</a>
+                      <span class="notebook-flip-hint">Scroll →</span>
+                    </div>
+                  </div>
+                  <div class="notebook-face notebook-face-back">
+                    <div>
+                      <div class="notebook-back-label">Notes — Project 01</div>
+                      <h4 class="notebook-back-title">Architecture & Stack</h4>
+                      <p class="notebook-desc">Zero authentication incidents in production. Signed HMAC-SHA256 tokens validated per-request via Spring Security filter chains.</p>
+                      <div class="notebook-back-tags">
+                        <span class="notebook-back-tag">Java 17</span>
+                        <span class="notebook-back-tag">Spring Boot 3</span>
+                        <span class="notebook-back-tag">JWT</span>
+                        <span class="notebook-back-tag">MySQL</span>
+                        <span class="notebook-back-tag">Docker</span>
+                      </div>
+                    </div>
+                    <div class="notebook-actions-row">
+                      <span class="notebook-flip-hint">Project 01 Notes</span>
+                      <a href="#" class="notebook-open-btn open-modal-btn" data-project-id="1">Case Study ↗</a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Page 2 -->
+                <div class="notebook-page" data-page="1">
+                  <div class="notebook-face notebook-face-front">
+                    <div class="notebook-page-top">
+                      <span>Project 02 / 04</span>
+                      <span class="notebook-sticker-badge">Automation</span>
+                    </div>
+                    <div class="notebook-photo-frame">
+                      <img src="assets/proj2.jpg" alt="Workflow Automation API System" draggable="false">
+                    </div>
+                    <h3 class="notebook-title">Workflow Automation API System</h3>
+                    <p class="notebook-desc">RESTful microservices automating 3 core workflows. Resolved N+1 query bottlenecks via JPA join fetches, cutting redundant queries by 50%+.</p>
+                    <div class="notebook-actions-row">
+                      <a href="#" class="notebook-open-btn open-modal-btn" data-project-id="2">View Details ↗</a>
+                      <span class="notebook-flip-hint">Scroll →</span>
+                    </div>
+                  </div>
+                  <div class="notebook-face notebook-face-back">
+                    <div>
+                      <div class="notebook-back-label">Notes — Project 02</div>
+                      <h4 class="notebook-back-title">Architecture & Stack</h4>
+                      <p class="notebook-desc">Backed by an automated test suite of 50+ JUnit 5 and Mockito scenarios ensuring rock-solid error handling across 4 releases.</p>
+                      <div class="notebook-back-tags">
+                        <span class="notebook-back-tag">Spring Boot</span>
+                        <span class="notebook-back-tag">JPA</span>
+                        <span class="notebook-back-tag">Hibernate</span>
+                        <span class="notebook-back-tag">JUnit 5</span>
+                        <span class="notebook-back-tag">Postman</span>
+                      </div>
+                    </div>
+                    <div class="notebook-actions-row">
+                      <span class="notebook-flip-hint">Project 02 Notes</span>
+                      <a href="#" class="notebook-open-btn open-modal-btn" data-project-id="2">Case Study ↗</a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Page 3 -->
+                <div class="notebook-page" data-page="2">
+                  <div class="notebook-face notebook-face-front">
+                    <div class="notebook-page-top">
+                      <span>Project 03 / 04</span>
+                      <span class="notebook-sticker-badge">Distributed</span>
+                    </div>
+                    <div class="notebook-photo-frame">
+                      <img src="assets/proj3.jpg" alt="Enterprise Microservices Suite" draggable="false">
+                    </div>
+                    <h3 class="notebook-title">Enterprise Microservices Suite & Gateway</h3>
+                    <p class="notebook-desc">Delivered 5+ Spring Boot microservices around decoupled domain boundaries for independent deployment, HikariCP tuning, and horizontal scaling.</p>
+                    <div class="notebook-actions-row">
+                      <a href="#" class="notebook-open-btn open-modal-btn" data-project-id="3">View Details ↗</a>
+                      <span class="notebook-flip-hint">Scroll →</span>
+                    </div>
+                  </div>
+                  <div class="notebook-face notebook-face-back">
+                    <div>
+                      <div class="notebook-back-label">Notes — Project 03</div>
+                      <h4 class="notebook-back-title">Architecture & Stack</h4>
+                      <p class="notebook-desc">Enforced team-wide Controller-Service-Repository (CSR) standards and standardized RESTful API contracts with Jakarta validation.</p>
+                      <div class="notebook-back-tags">
+                        <span class="notebook-back-tag">Microservices</span>
+                        <span class="notebook-back-tag">REST APIs</span>
+                        <span class="notebook-back-tag">HikariCP</span>
+                        <span class="notebook-back-tag">Docker</span>
+                      </div>
+                    </div>
+                    <div class="notebook-actions-row">
+                      <span class="notebook-flip-hint">Project 03 Notes</span>
+                      <a href="#" class="notebook-open-btn open-modal-btn" data-project-id="3">Case Study ↗</a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Page 4 -->
+                <div class="notebook-page" data-page="3">
+                  <div class="notebook-face notebook-face-front">
+                    <div class="notebook-page-top">
+                      <span>Project 04 / 04</span>
+                      <span class="notebook-sticker-badge">Performance</span>
+                    </div>
+                    <div class="notebook-photo-frame">
+                      <img src="assets/proj4.jpg" alt="Relational Query Optimizer" draggable="false">
+                    </div>
+                    <h3 class="notebook-title">Relational Query Optimizer & Indexing Engine</h3>
+                    <p class="notebook-desc">Optimized MySQL schemas and transactional queries via composite indexing and query rewriting, cutting average API response latency by 40%.</p>
+                    <div class="notebook-actions-row">
+                      <a href="#" class="notebook-open-btn open-modal-btn" data-project-id="4">View Details ↗</a>
+                      <span class="notebook-flip-hint">End of Log</span>
+                    </div>
+                  </div>
+                  <div class="notebook-face notebook-face-back">
+                    <div>
+                      <div class="notebook-back-label">Notes — Project 04</div>
+                      <h4 class="notebook-back-title">Architecture & Stack</h4>
+                      <p class="notebook-desc">Deep EXPLAIN ANALYZE profiling and multi-column composite indexing under sustained concurrent load.</p>
+                      <div class="notebook-back-tags">
+                        <span class="notebook-back-tag">MySQL</span>
+                        <span class="notebook-back-tag">Indexing</span>
+                        <span class="notebook-back-tag">Mockito</span>
+                        <span class="notebook-back-tag">CSR</span>
+                      </div>
+                    </div>
+                    <div class="notebook-actions-row">
+                      <span class="notebook-flip-hint">Project 04 Notes</span>
+                      <a href="#" class="notebook-open-btn open-modal-btn" data-project-id="4">Case Study ↗</a>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="mobile-notebook-nav">
+              <button type="button" class="mobile-nb-btn" id="mobileNbPrev">← Prev</button>
+              <button type="button" class="mobile-nb-btn" id="mobileNbNext">Next →</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT ME SECTION -->
+  <section class="contact-me-section" id="contact-me">
+    <div class="container">
+      <span class="section-label">Direct Channels</span>
+      <h2 class="section-heading">CONTACT ME</h2>
+
+      <div class="contact-me-grid">
+        <a href="tel:+918121969699" class="contact-pill-card">
+          <div class="contact-pill-icon">
+            <img src="assets/icon_call.jpg" alt="Call Logo">
+          </div>
+          <div>
+            <div class="contact-pill-title">Call</div>
+            <div class="contact-pill-val">+91 81219 69699</div>
+          </div>
+        </a>
+
+        <a href="mailto:yoshith.nagidi@gmail.com" class="contact-pill-card">
+          <div class="contact-pill-icon">
+            <img src="assets/icon_mail.jpg" alt="Gmail Logo">
+          </div>
+          <div>
+            <div class="contact-pill-title">Gmail</div>
+            <div class="contact-pill-val">yoshith.nagidi@gmail.com</div>
+          </div>
+        </a>
+
+        <a href="https://github.com/Yoshith-1808" target="_blank" rel="noopener noreferrer" class="contact-pill-card">
+          <div class="contact-pill-icon">
+            <img src="assets/icon_github.jpg" alt="GitHub Logo">
+          </div>
+          <div>
+            <div class="contact-pill-title">GitHub</div>
+            <div class="contact-pill-val">github.com/Yoshith-1808</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LET'S WORK TOGETHER -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+
+        <div class="contact-form-wrap">
+          <span class="section-label">Get in Touch</span>
+          <h2 class="section-heading" style="font-size: clamp(28px, 3.2vw, 40px); margin-bottom: 8px;">LET'S WORK TOGETHER</h2>
+          <p class="section-desc" style="font-size: 14px; margin-bottom: 4px;">
+            Let's build something robust and scalable together.
+          </p>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-row-2col">
+              <div class="form-group">
+                <label for="formName" class="form-label">Name</label>
+                <input type="text" id="formName" class="form-input" placeholder="Your Name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="formEmail" class="form-label">Email</label>
+                <input type="email" id="formEmail" class="form-input" placeholder="your.email@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="formService" class="form-label">Service Needed ?</label>
+              <select id="formService" class="form-select" required>
+                <option value="" disabled selected>Select an engineering area…</option>
+                <option value="microservices">Spring Boot Microservices Architecture</option>
+                <option value="security">Stateless JWT Auth & RBAC Security</option>
+                <option value="optimization">Database & Query Optimization</option>
+                <option value="apis">RESTful API Design & Automated Testing</option>
+                <option value="fulltime">Full-Time Software Engineer Role</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="formMessage" class="form-label">What Can I Help You With...</label>
+              <textarea id="formMessage" class="form-textarea" placeholder="Tell me about your project, team requirements, or opportunities..." required></textarea>
+            </div>
+
+            <button type="submit" class="form-submit-btn">
+              <span>Submit Message</span>
+              <svg viewBox="0 0 24 24" fill="none"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </button>
+
+            <div class="form-toast" id="formToast">
+              ✓ Thank you! Your message has been received. I will get back to you promptly.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <span class="project-category-badge" id="modalCategory">Category</span>
+      <h2 class="title-display" id="modalTitle" style="font-size: 30px; margin-bottom: 12px;">Project Title</h2>
+      <div style="font-size: 12.5px; color: var(--accent-lime); font-weight: 600; margin-bottom: 16px;" id="modalTech">Tech Stack</div>
+      <p class="section-desc" id="modalOverview" style="max-width: 100%; margin-bottom: 20px;">Overview</p>
+      <div style="border-top: 1px solid var(--border-color); padding-top: 16px;">
+        <h4 style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px;">Architectural Highlights</h4>
+        <ul style="list-style: disc; padding-left: 18px; color: var(--text-secondary); line-height: 1.7; font-size: 14px;" id="modalFeatures"></ul>
+      </div>
+      <div style="margin-top: 24px;">
+        <a href="#contact" class="nav-cta-btn" onclick="document.getElementById('modalCloseBtn').click();">
+          <span>Inquire About This Implementation</span>
+          <svg viewBox="0 0 24 24" fill="none"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
