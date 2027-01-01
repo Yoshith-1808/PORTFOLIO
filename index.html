@@ -326,21 +326,22 @@
       height: 46px;
       width: auto;
       overflow: visible;
-      filter: drop-shadow(0 1px 2px rgba(120, 78, 12, 0.22));
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
+      --gold-a: #7d500e;
+      --gold-b: #c89226;
+      --gold-c: #e7bd52;
+      filter: drop-shadow(0 1px 1px rgba(90, 56, 8, 0.2));
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .nav-logo:hover .nav-signature-svg {
-      transform: scale(1.04);
-      filter: drop-shadow(0 2px 10px rgba(232, 195, 106, 0.55));
+      transform: scale(1.03);
     }
 
     html[data-theme="dark"] .nav-signature-svg {
-      filter: drop-shadow(0 0 8px rgba(232, 195, 106, 0.38));
-    }
-
-    html[data-theme="dark"] .nav-logo:hover .nav-signature-svg {
-      filter: drop-shadow(0 0 14px rgba(255, 240, 181, 0.65));
+      --gold-a: #c6932e;
+      --gold-b: #f3d27a;
+      --gold-c: #fff1bd;
+      filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.45));
     }
 
     @media (max-width: 640px) {
@@ -1364,18 +1365,11 @@
       >
         <defs>
           <linearGradient id="navGoldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="#a8741c" />
-            <stop offset="22%" stop-color="#f3d078" />
-            <stop offset="40%" stop-color="#fff4c4">
-              <animate
-                attributeName="offset"
-                values="0.15;0.85;0.15"
-                dur="4.2s"
-                repeatCount="indefinite"
-              />
-            </stop>
-            <stop offset="62%" stop-color="#d4a238" />
-            <stop offset="100%" stop-color="#9e6b18" />
+            <stop offset="0%" stop-color="var(--gold-a)" />
+            <stop offset="35%" stop-color="var(--gold-b)" />
+            <stop offset="55%" stop-color="var(--gold-c)" />
+            <stop offset="80%" stop-color="var(--gold-b)" />
+            <stop offset="100%" stop-color="var(--gold-a)" />
           </linearGradient>
         </defs>
 
