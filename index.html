@@ -314,54 +314,34 @@
     }
 
     .nav-logo {
-      font-family: Georgia, 'Instrument Serif', serif;
-      color: var(--text);
-      text-decoration: none;
       display: inline-flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 2px;
-      max-width: 225px;
-      line-height: 1.15;
-    }
-
-    .nav-dict-word {
-      font-size: 22px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      align-items: center;
+      text-decoration: none;
       line-height: 1;
     }
 
-    .nav-dict-phonetic {
-      font-size: 11px;
-      color: var(--muted);
-      letter-spacing: 0.01em;
-    }
-
-    .nav-dict-phonetic em {
-      font-style: italic;
-    }
-
-    .nav-dict-rule {
+    .nav-signature {
       display: block;
-      width: 100%;
-      height: 1px;
-      background: var(--text);
-      opacity: 0.55;
-      margin: 2px 0;
+      height: 54px;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
     }
 
-    .nav-dict-def {
-      font-size: 10px;
-      line-height: 1.25;
-      color: var(--muted);
-      font-weight: 400;
+    .nav-logo:hover .nav-signature {
+      transform: scale(1.04);
+    }
+
+    html[data-theme="dark"] .nav-signature,
+    body.dark .nav-signature {
+      filter: invert(1) contrast(1.15);
+      mix-blend-mode: screen;
     }
 
     @media (max-width: 640px) {
-      .nav-dict-def,
-      .nav-dict-rule {
-        display: none;
+      .nav-signature {
+        height: 44px;
       }
     }
 
@@ -1370,11 +1350,12 @@
 
   <!-- Fixed navigation -->
   <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
-    <a href="#top" class="nav-logo" id="navLogo" aria-label="Yoshith — The Mentalist style definition">
-      <span class="nav-dict-word">Yoshith</span>
-      <span class="nav-dict-phonetic"><em>/ˈjoʊ.ʃɪθ/</em> noun</span>
-      <span class="nav-dict-rule" aria-hidden="true"></span>
-      <span class="nav-dict-def">Someone who uses mental acuity, code, and sharp observation to build what others miss.</span>
+    <a href="#top" class="nav-logo" id="navLogo" aria-label="Yoshith signature">
+      <img
+        class="nav-signature"
+        src="assets/props/yoshith-signature.jpg"
+        alt="Yoshith"
+      />
     </a>
     <div class="nav-links">
       <a href="#about">About</a>
